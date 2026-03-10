@@ -1,0 +1,38 @@
+<header class="glass-nav-shell">
+  <nav class="glass-nav" data-site-header>
+    <div class="flex items-center gap-8">
+      <a href="{{ .Site.Home.RelPermalink }}" class="logo-link" aria-label="返回首页">
+        <span class="logo-badge">A</span>
+        <span class="logo-text">{{ .Site.Title }}</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="{{ .Site.Home.RelPermalink }}" class="nav-link {{ if .IsHome }}is-active{{ end }}">首页</a>
+        {{ with .Site.GetPage `section` `posts` }}
+        <a href="{{ .RelPermalink }}" class="nav-link {{ if eq $.Section `posts` }}is-active{{ end }}">文章</a>
+        {{ end }}
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2">
+      {{ if .Site.Params.search }}
+      <button id="search-open" class="nav-icon-button" type="button" aria-label="打开搜索">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+      </button>
+      {{ end }}
+
+      {{ if .Site.Params.darkMode }}
+      <button id="theme-toggle" class="nav-icon-button" type="button" aria-label="切换深色模式">
+        <svg id="theme-toggle-light-icon" class="hidden h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0M17 11a1 1 0 100-2h-1a1 1 0 100 2h1m-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1M5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 10-1.414 1.414l.707.707m1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414M4 11a1 1 0 100-2H3a1 1 0 100 2h1" />
+        </svg>
+        <svg id="theme-toggle-dark-icon" class="hidden h-5 w-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+        </svg>
+      </button>
+      {{ end }}
+    </div>
+  </nav>
+</header>

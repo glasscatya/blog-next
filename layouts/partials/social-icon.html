@@ -1,0 +1,31 @@
+{{- $id := lower (or .id .name) -}}
+{{- $class := .class | default "h-5 w-5" -}}
+
+{{- if eq $id "github" -}}
+<svg class="{{ $class }}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 .5C5.65.5.5 5.66.5 12.02c0 5.09 3.29 9.41 7.86 10.94.58.11.79-.25.79-.56 0-.28-.01-1.2-.02-2.18-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.76 1.2 1.76 1.2 1.03 1.77 2.7 1.26 3.36.97.1-.75.4-1.26.72-1.55-2.56-.29-5.25-1.29-5.25-5.72 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.19 1.18a11.05 11.05 0 0 1 5.81 0c2.22-1.49 3.19-1.18 3.19-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.44-2.69 5.42-5.26 5.71.42.37.78 1.08.78 2.18 0 1.58-.01 2.85-.01 3.24 0 .31.21.68.8.56a11.52 11.52 0 0 0 7.85-10.94C23.5 5.66 18.35.5 12 .5Z"/>
+</svg>
+{{- else if or (eq $id "twitter") (eq $id "x") (eq $id "x-twitter") -}}
+<svg class="{{ $class }}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M18.244 2H21.5l-7.11 8.128L22.75 22h-6.54l-5.12-6.683L5.24 22H2l7.604-8.692L1.59 2h6.706l4.628 6.117L18.244 2Zm-1.147 18h1.804L7.33 3.895H5.394L17.097 20Z"/>
+</svg>
+{{- else if eq $id "email" -}}
+<svg class="{{ $class }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5H3.75a1.5 1.5 0 0 1-1.5-1.5v-7.5a1.5 1.5 0 0 1 1.5-1.5Z"/>
+  <path stroke-linecap="round" stroke-linejoin="round" d="m3.75 8.25 8.25 6 8.25-6"/>
+</svg>
+{{- else if eq $id "linkedin" -}}
+<svg class="{{ $class }}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.61 0 4.28 2.38 4.28 5.48v6.26ZM5.3 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.08 20.45H3.52V9h3.56v11.45Z"/>
+</svg>
+{{- else if eq $id "rss" -}}
+<svg class="{{ $class }}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M6.18 17.82a1.64 1.64 0 1 1 0-3.28 1.64 1.64 0 0 1 0 3.28ZM4 9.57v3.2a7.23 7.23 0 0 1 7.23 7.23h3.2C14.43 14.8 9.2 9.57 4 9.57Zm0-5.57v3.2C11.78 7.2 16.8 12.22 16.8 20h3.2C20 10.45 13.55 4 4 4Z"/>
+</svg>
+{{- else -}}
+<svg class="{{ $class }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H19.5V12"/>
+  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 6-9.75 9.75"/>
+  <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 13.5v4.125a1.125 1.125 0 0 1-1.125 1.125H6.375A1.125 1.125 0 0 1 5.25 17.625V7.875A1.125 1.125 0 0 1 6.375 6.75H10.5"/>
+</svg>
+{{- end -}}

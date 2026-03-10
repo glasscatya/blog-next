@@ -1,0 +1,47 @@
+baseURL = 'https://example.org/'
+languageCode = 'zh-CN'
+title = 'Aura'
+enableRobotsTXT = true
+
+[params]
+  description = "一个极简且高质感的个人博客主题"
+  author = "Your Name"
+  avatar = "/images/avatar.jpg"
+  bio = "高级前端工程师 / 极简主义追求者 / 摄影爱好者"
+
+  # 功能开关
+  darkMode = true
+  search = true
+  katex = true
+
+[[params.socials]]
+name = "GitHub"
+id = "github"
+url = "https://github.com/"
+
+[[params.socials]]
+name = "Twitter"
+id = "x"
+url = "https://twitter.com/"
+
+[[params.socials]]
+name = "Email"
+id = "email"
+url = "mailto:hello@example.com"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true # 允许 Markdown 中使用 HTML
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
+    style = "dracula" # 代码高亮样式
+  [markup.tableOfContents]
+    endLevel = 3
+    ordered = false
+    startLevel = 2
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON'] # 首页增加 JSON 输出用于搜索索引

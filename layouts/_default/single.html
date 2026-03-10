@@ -1,0 +1,36 @@
+{{ define "main" }}
+<div class="mx-auto grid max-w-[84rem] gap-8 lg:grid-cols-[15rem_minmax(0,50rem)_15rem] xl:grid-cols-[16rem_minmax(0,50rem)_16rem]">
+  {{ partial "toc.html" . }}
+
+  <article id="article-content" class="min-w-0 lg:col-start-2">
+    <header class="mb-6 px-2 pt-2 text-center md:text-left">
+      <span class="date-pill">{{ .Date.Format "2006年01月02日" }}</span>
+      <h1 class="mt-5 text-4xl font-semibold leading-tight tracking-tight sm:text-[3.15rem]" style="color: var(--text-main);">{{ .Title }}</h1>
+      <div class="meta-row mt-5 justify-center md:justify-start">
+        <span>{{ .ReadingTime }} 分钟阅读</span>
+        <span aria-hidden="true">/</span>
+        <span>{{ .Params.author | default .Site.Params.author }}</span>
+      </div>
+      {{ with .Params.tags }}
+      <div class="mt-6 flex flex-wrap justify-center gap-2 md:justify-start">
+        {{ range . }}
+        <a href="{{ printf `/tags/%s/` (. | urlize) | relURL }}" class="meta-chip">#{{ . }}</a>
+        {{ end }}
+      </div>
+      {{ end }}
+    </header>
+
+    <div class="article-shell section-enter prose prose-neutral max-w-none dark:prose-invert prose-headings:scroll-mt-28">
+      {{ .Content }}
+    </div>
+
+    <footer class="mt-8">
+      {{ partial "comments.html" . }}
+    </footer>
+
+    {{ partial "katex.html" . }}
+  </article>
+
+  <div class="hidden lg:block" aria-hidden="true"></div>
+</div>
+{{ end }}
