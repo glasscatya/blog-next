@@ -1,13 +1,13 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://glasscatya.github.io/blog-next/'
 languageCode = 'zh-CN'
-title = 'Aura'
+title = 'glasscat'
 enableRobotsTXT = true
 
 [params]
-  description = "一个极简且高质感的个人博客主题"
-  author = "Your Name"
-  avatar = "/images/avatar.jpg"
-  bio = "高级前端工程师 / 极简主义追求者 / 摄影爱好者"
+  description = "Curiosity is All You Need."
+  author = "glasscat"
+  avatar = "/images/avatar.png"
+  bio = "Hangzhou · GitHub @glasscatya"
 
   # 功能开关
   darkMode = true
@@ -17,17 +17,7 @@ enableRobotsTXT = true
 [[params.socials]]
 name = "GitHub"
 id = "github"
-url = "https://github.com/"
-
-[[params.socials]]
-name = "Twitter"
-id = "x"
-url = "https://twitter.com/"
-
-[[params.socials]]
-name = "Email"
-id = "email"
-url = "mailto:hello@example.com"
+url = "https://github.com/glasscatya"
 
 [markup]
   [markup.goldmark]

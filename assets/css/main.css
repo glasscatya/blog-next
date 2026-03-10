@@ -69,60 +69,6 @@
 }
 
 @layer components {
-  .ambient-stage {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    overflow: hidden;
-    pointer-events: none;
-  }
-
-  .ambient-blob {
-    position: absolute;
-    border-radius: 9999px;
-    filter: blur(88px);
-    opacity: 0.72;
-    animation: float-blob 16s infinite alternate ease-in-out;
-  }
-
-  .ambient-blob--one {
-    width: 26rem;
-    height: 26rem;
-    top: -7rem;
-    left: -7rem;
-    background: rgba(186, 230, 253, 0.9);
-  }
-
-  .ambient-blob--two {
-    width: 22rem;
-    height: 22rem;
-    right: -5rem;
-    bottom: 12vh;
-    background: rgba(224, 242, 254, 0.92);
-    animation-delay: -5s;
-  }
-
-  .ambient-blob--three {
-    width: 18rem;
-    height: 18rem;
-    top: 42%;
-    left: 58%;
-    background: rgba(191, 219, 254, 0.64);
-    animation-delay: -9s;
-  }
-
-  .dark .ambient-blob--one {
-    background: rgba(56, 189, 248, 0.18);
-  }
-
-  .dark .ambient-blob--two {
-    background: rgba(59, 130, 246, 0.16);
-  }
-
-  .dark .ambient-blob--three {
-    background: rgba(14, 165, 233, 0.12);
-  }
-
   .glass-nav-shell {
     @apply fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6 lg:px-8;
   }
@@ -525,16 +471,6 @@
   padding-bottom: 0.25rem;
 }
 
-@keyframes float-blob {
-  0% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-
-  100% {
-    transform: translate3d(44px, 40px, 0) scale(1.08);
-  }
-}
-
 @keyframes fade-rise {
   from {
     opacity: 0;
@@ -548,13 +484,6 @@
 }
 
 @media (max-width: 768px) {
-  .ambient-blob--one,
-  .ambient-blob--two,
-  .ambient-blob--three {
-    filter: blur(72px);
-    opacity: 0.56;
-  }
-
   .hero-open::before {
     width: 15rem;
     height: 15rem;
