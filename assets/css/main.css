@@ -128,7 +128,7 @@
   }
 
   .glass-nav {
-    max-width: 860px;
+    max-width: 56rem;
     margin: 0 auto;
     height: 70px;
     padding: 0 1.1rem;
@@ -259,7 +259,7 @@
   }
 
   .dark .hero-open::before {
-    background: radial-gradient(circle, rgba(56, 189, 248, 0.16) 0%, rgba(14, 165, 233, 0.06) 60%, transparent 100%);
+    content: none;
   }
 
   .hero-avatar {
