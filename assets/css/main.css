@@ -277,7 +277,11 @@
   }
 
   .dark .hero-avatar::before {
-    background: linear-gradient(135deg, rgba(148, 197, 228, 0.22), rgba(15, 23, 36, 0.04));
+    content: none;
+  }
+
+  .dark .hero-avatar {
+    box-shadow: 0 16px 28px rgba(2, 8, 23, 0.22);
   }
 
   .hero-avatar img {
@@ -357,10 +361,12 @@
 
   .dark .social-link {
     background: rgba(255, 255, 255, 0.05);
+    box-shadow: none;
   }
 
   .dark .social-link:hover {
     background: rgba(255, 255, 255, 0.1);
+    box-shadow: none;
   }
 
   .post-card {
