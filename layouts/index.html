@@ -5,7 +5,7 @@
   <section class="hero-open section-enter mx-auto max-w-[46rem] text-center">
     {{ with .Site.Params.avatar }}
     <div class="hero-avatar mx-auto">
-      <img src="{{ . | absURL }}" alt="{{ $.Site.Params.author }} 的头像">
+      <img src="{{ . | relURL }}" alt="{{ $.Site.Params.author }} 的头像">
     </div>
     {{ end }}
 

@@ -1,4 +1,4 @@
-baseURL = 'https://glasscatya.github.io/blog-next/'
+baseURL = 'http://localhost:1313/'
 languageCode = 'zh-CN'
 title = 'glasscat'
 enableRobotsTXT = true

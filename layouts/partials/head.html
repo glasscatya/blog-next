@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap">
 
 <script>
-  window.__AURA_BASE_URL__ = {{ .Site.Home.RelPermalink | jsonify }};
+  window.__AURA_BASE_URL__ = '{{ .Site.Home.RelPermalink }}';
 
   if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
     document.documentElement.classList.add('dark');

@@ -18,7 +18,7 @@
 </div>
 
 <script>
-  window.__AURA_SEARCH_INDEX__ = {{ `index.json` | relLangURL | jsonify }};
+  window.__AURA_SEARCH_INDEX__ = '{{ `index.json` | relLangURL }}';
 </script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
 {{ $searchJs := resources.Get "js/search.js" | minify | fingerprint }}
