@@ -1,8 +1,8 @@
 {{ define "main" }}
 <section class="mx-auto max-w-4xl space-y-8 py-8 sm:py-12">
-  <header class="hero-shell section-enter text-center md:text-left">
+  <header class="hero-shell section-enter text-left">
     <p class="section-label">Archive</p>
-    <h1 class="hero-title">{{ .Title }}</h1>
+    <h1 class="hero-title archive-hero-title">{{ .Title }}</h1>
     {{ with .Content }}
     <div class="hero-copy max-w-none prose prose-neutral md:mx-0 dark:prose-invert">{{ . }}</div>
     {{ else }}

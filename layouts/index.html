@@ -1,21 +1,23 @@
 {{ define "main" }}
 {{ $pages := where .Site.RegularPages "Section" "posts" }}
 
-<div class="mx-auto max-w-4xl space-y-10 py-8 sm:py-12">
-  <section class="hero-open section-enter mx-auto max-w-3xl text-center">
+<div class="mx-auto max-w-4xl space-y-12 py-10 sm:py-14">
+  <section class="hero-open section-enter mx-auto max-w-[46rem] text-center">
     {{ with .Site.Params.avatar }}
     <div class="hero-avatar mx-auto">
       <img src="{{ . | absURL }}" alt="{{ $.Site.Params.author }} 的头像">
     </div>
     {{ end }}
 
-    <p class="section-label mt-7">Minimal blue glass journal</p>
-    <p class="mt-3 text-sm" style="color: var(--text-muted);">{{ .Site.Params.author }}</p>
+    <div class="hero-meta">
+      <p class="section-label">Minimal blue glass journal</p>
+      <p class="hero-author">{{ .Site.Params.author }}</p>
+    </div>
 
-    <h1 class="hero-title mt-6">保持简单，保持纯粹</h1>
+    <h1 class="hero-title">保持简单，保持纯粹</h1>
     <p class="hero-copy mx-auto">{{ .Site.Params.description }} {{ .Site.Params.bio }}</p>
 
-    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+    <div class="hero-socials">
       {{ range .Site.Params.socials }}
       <a href="{{ .url }}" class="social-link" target="_blank" rel="noopener" aria-label="{{ .name }}" title="{{ .name }}">
         <span class="sr-only">{{ .name }}</span>

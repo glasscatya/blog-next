@@ -241,7 +241,7 @@
   }
 
   .hero-open {
-    @apply relative px-2 py-6 sm:py-8;
+    @apply relative px-3 py-8 sm:px-5 sm:py-10;
   }
 
   .hero-open::before {
@@ -284,6 +284,16 @@
     @apply h-full w-full rounded-full object-cover;
   }
 
+  .hero-meta {
+    @apply mt-7 flex flex-col items-center gap-2;
+  }
+
+  .hero-author {
+    @apply text-sm;
+    color: var(--text-muted);
+    letter-spacing: 0.02em;
+  }
+
   .section-label {
     @apply text-[0.72rem] font-semibold uppercase tracking-[0.35em];
     color: rgba(100, 116, 139, 0.82);
@@ -294,14 +304,25 @@
   }
 
   .hero-title {
-    @apply mt-4 text-4xl font-semibold tracking-tight sm:text-5xl;
+    @apply mx-auto mt-7 max-w-[11ch] text-4xl font-semibold tracking-tight sm:text-5xl;
     color: var(--text-main);
     letter-spacing: -0.04em;
+    line-height: 1.06;
+  }
+
+  .archive-hero-title {
+    margin-left: 0;
+    margin-right: 0;
+    max-width: none;
   }
 
   .hero-copy {
-    @apply mt-5 max-w-2xl text-base leading-8 sm:text-lg;
+    @apply mt-6 max-w-[36rem] text-[1.02rem] leading-8 sm:text-[1.08rem];
     color: var(--text-muted);
+  }
+
+  .hero-socials {
+    @apply mt-9 flex flex-wrap items-center justify-center gap-3;
   }
 
   .avatar-frame {
@@ -316,10 +337,10 @@
   }
 
   .social-link {
-    @apply inline-flex h-11 w-11 items-center justify-center rounded-full;
+    @apply inline-flex h-[2.85rem] w-[2.85rem] items-center justify-center rounded-full;
     border: 1px solid var(--surface-border);
-    background: rgba(255, 255, 255, 0.4);
-    box-shadow: 0 10px 20px rgba(123, 174, 220, 0.1);
+    background: rgba(255, 255, 255, 0.46);
+    box-shadow: 0 12px 24px rgba(123, 174, 220, 0.1);
     color: var(--text-muted);
   }
 
@@ -330,8 +351,16 @@
 
   .social-link:hover {
     transform: translateY(-3px);
-    background: rgba(255, 255, 255, 0.74);
+    background: rgba(255, 255, 255, 0.82);
     box-shadow: var(--shadow-hover);
+  }
+
+  .dark .social-link {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .dark .social-link:hover {
+    background: rgba(255, 255, 255, 0.1);
   }
 
   .post-card {
